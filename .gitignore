@@ -1,0 +1,3 @@
+# the packages are release assets (training-YYYY-MM-DD), not committed
+dist/
+.DS_Store
